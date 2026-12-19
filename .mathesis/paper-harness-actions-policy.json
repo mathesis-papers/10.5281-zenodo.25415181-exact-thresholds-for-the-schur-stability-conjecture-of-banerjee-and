@@ -1,0 +1,39 @@
+{
+  "app_actor": 5732095,
+  "bootstrap_sha256": "594bbb8355252337f111419728642d3e1cc0cda26f3407d62840b01f93ea7c74",
+  "harness_revision": "766fcbd2202f6e90c293e60238fffcee10d1747e",
+  "policy": {
+    "conditions": {
+      "workflow_path": {
+        "exclude": [],
+        "include": [
+          ".github/workflows/paper-proof.yml",
+          ".github/workflows/paper-publish.yml"
+        ]
+      }
+    },
+    "enforcement": "active",
+    "name": "Mathesis native paper workflow events",
+    "rules": [
+      {
+        "parameters": {
+          "allowed_events": [
+            "pull_request_target",
+            "push",
+            "workflow_dispatch",
+            "workflow_run"
+          ]
+        },
+        "type": "restrict_action_events"
+      }
+    ]
+  },
+  "provider_repository_id": 1503215112,
+  "repository": "mathesis-papers/10.5281-zenodo.25415181-exact-thresholds-for-the-schur-stability-conjecture-of-banerjee-and",
+  "schema": "mathesis.paper-harness-actions-policy.v1",
+  "state": "create_attempted",
+  "workflow_sha256": {
+    ".github/workflows/paper-proof.yml": "e646e419ac66be8a465bd549d9106f900b0986e5559f01e4dd3c1bcbb82ab519",
+    ".github/workflows/paper-publish.yml": "a9ed3cb8e578febc523ccded0034eed6aa4fe6aca9251c2c6480e07e29a4cc76"
+  }
+}
