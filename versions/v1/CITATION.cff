@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Exact thresholds for the Schur stability conjecture of Banerjee and Chaudhury extending Patel's counterexample"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-19"
+version: "1"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/banerjee-chaudhury-2025-conjecture-1-1-refutation?version=1"
+license: "CC-BY-4.0"

@@ -1,0 +1,56 @@
+{
+  "harness_revision": "766fcbd2202f6e90c293e60238fffcee10d1747e",
+  "initial_files": {
+    ".github/workflows/paper-proof.yml": {
+      "mode": "100644",
+      "sha256": "e646e419ac66be8a465bd549d9106f900b0986e5559f01e4dd3c1bcbb82ab519"
+    },
+    ".github/workflows/paper-publish.yml": {
+      "mode": "100644",
+      "sha256": "a9ed3cb8e578febc523ccded0034eed6aa4fe6aca9251c2c6480e07e29a4cc76"
+    },
+    "lean/.gitignore": {
+      "mode": "100644",
+      "sha256": "a69e5dd24957c94585eb2805f2354cf6ad466526891d8b5cfd2c07a2b75fd9b2"
+    },
+    "lean/PROOF_SUBMISSION.md": {
+      "mode": "100644",
+      "sha256": "4265dc7627e2d8ed8579b169e55a9acf48f7b7c9170b04448807aca3ff337408"
+    },
+    "lean/PROPOSITION.md": {
+      "mode": "100644",
+      "sha256": "2623c4020d1a73ff67f167aa7faa519804ecfe6a31db0834673bc4ae67ea3711"
+    },
+    "lean/README.md": {
+      "mode": "100644",
+      "sha256": "15ff1a123e6653e7bfd95ec0a206fdaf80130a3d558b2898b1accedc3637fe05"
+    },
+    "lean/environment/lake-manifest.json": {
+      "mode": "100644",
+      "sha256": "1bb9bfa56d042f2064d7a53a80f643e9cb1c9104bc1447a26153c267179922ed"
+    },
+    "lean/environment/lakefile.toml": {
+      "mode": "100644",
+      "sha256": "955328a13ab3502ad02eae34a5944807286d2cf003a6ae4b4930823759a7f39b"
+    },
+    "lean/environment/lean-toolchain": {
+      "mode": "100644",
+      "sha256": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+    },
+    "lean/targets.json": {
+      "mode": "100644",
+      "sha256": "b2f53a35b00fe3004aa8d155f3b6256664aaccb24bb56355f3e4d2ea496f0fe2"
+    }
+  },
+  "manuscript": {
+    "repository": "mathesis-papers/10.5281-zenodo.25415181-exact-thresholds-for-the-schur-stability-conjecture-of-banerjee-and",
+    "sha256": {
+      "pdf": "6c2de30aa1cedb339333fd323d581461b08b7a34fb9f07d649cce54f2c5dde86",
+      "source": "4c583932767a9e06863bd64c53e9c44dccdab1b0a9c4468a678ea99584ce8612"
+    },
+    "version": 1,
+    "work": "banerjee-chaudhury-2025-conjecture-1-1-refutation"
+  },
+  "profile": "mathlib",
+  "schema": "mathesis.paper-harness-bootstrap.v1"
+}
