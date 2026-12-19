@@ -5,13 +5,15 @@
 We extend Patel’s counterexample (20 August 2026, MathDB 370245, Solution 1) to Banerjee and Chaudhury’s Conjecture 1.1 (arXiv:2509.06715v1, §1, p. 4) by determining the full stability interval of each operator in his family. We also construct positive rank-two stochastic matrices of order m+1 for each m ≥ 3. Both operators can first lose stability at any prescribed step in (m/(m−1), 2), even for positive definite data matrices. A quadratic test gives exact intervals in the original numerical examples.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25415182](https://doi.org/10.5281/zenodo.25415182)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25415181](https://doi.org/10.5281/zenodo.25415181)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [banerjee-chaudhury-2025-conjecture-1-1-refutation](https://mathesis-omega-research.apps.chrono-ai.fun/papers/banerjee-chaudhury-2025-conjecture-1-1-refutation?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Exact thresholds for the Schur stability conjecture of Banerjee and Chaudhury extending Patel's counterexample. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/banerjee-chaudhury-2025-conjecture-1-1-refutation?version=1
+Haobo Ma, Wenlin Zhang (2026). Exact thresholds for the Schur stability conjecture of Banerjee and Chaudhury extending Patel's counterexample. Mathesis, version 1. https://doi.org/10.5281/zenodo.25415182
 
 ## Statement progress
 
